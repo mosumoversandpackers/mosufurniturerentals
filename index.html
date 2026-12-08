@@ -3,7 +3,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
 <style>
 :root {
     --app-padding: 20px;
@@ -541,6 +541,25 @@ body {
  #print-summary .print-order-table th:nth-child(6) { width:15%; }
 }
 
+</style><style media="screen">
+.header{position:sticky;padding:calc(16px + env(safe-area-inset-top)) 0 16px}
+.feed{display:grid;grid-template-columns:minmax(0,1fr);max-width:1280px;margin:16px auto 0;padding:0 clamp(10px,3vw,32px) 110px;gap:18px;align-items:start}
+.info-section,.category-tabs{grid-column:1/-1}
+.info-section{padding:16px}
+.category-tab{min-height:44px}
+.feed .product-card{width:100%;min-width:0;border-radius:20px}
+.product-card .image-gallery{height:auto;aspect-ratio:1;max-height:480px;flex:none;background:white;scrollbar-width:none}
+.image-gallery img{object-fit:contain;min-width:0}
+.info-panel{min-width:0;padding:16px}
+.price-table th,.price-table td{padding:7px 4px;overflow-wrap:anywhere}
+@media(min-width:768px){
+.feed{grid-template-columns:repeat(2,minmax(0,1fr))}
+.info-section ul{display:grid;grid-template-columns:1fr 1fr;gap:8px 32px}
+.info-section li{margin:0}
+}
+@media(min-width:1200px){.feed{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:360px){.info-panel{padding:12px}}
+@media(hover:none){.product-card:hover{transform:none}}
 </style></head>
 <body>
 <header class="header">
@@ -553,6 +572,7 @@ body {
 <li><strong>Deposit</strong>: No Deposit for working professionals</li>
 <li><strong>Lock-in period</strong>: 3 months </li>
 <li><strong>Delivery </strong>: Charges based on delivery location</li>
+<li><strong>Delivery Time:</strong> 3-5 days</li>
 </ul>
 </section>
 <!-- ==================== CATEGORY TABS ==================== -->
@@ -567,7 +587,7 @@ body {
 <!-- ==================== FURNITURE ITEMS ==================== -->
 <section class="product-card furniture-item">
 <div class="image-gallery">
-<img decoding="async" loading="eager" src="Color Options.jpeg"/>
+<img decoding="async" loading="eager" fetchpriority="high" alt="Color Options" width="1254" height="1254" src="color-options-960.webp" srcset="color-options-480.webp 480w, color-options-960.webp 960w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
 </div>
 <div class="info-panel">
 <h2 class="title">Choose Your Color</h2>
@@ -581,9 +601,9 @@ body {
 <span class="dot"></span>
 </div>
 <div class="image-gallery gallery-65">
-<img decoding="async" loading="lazy" src="Essential Mattress.png?w=800"/>
-<img decoding="async" loading="lazy" src="Single Mattress.png?w=800"/>
-<img decoding="async" loading="lazy" src="Elite Mattress.png?w=800"/>
+<img decoding="async" loading="lazy" alt="Essential Mattress" width="1025" height="834" src="essential-mattress-960.webp" srcset="essential-mattress-480.webp 480w, essential-mattress-960.webp 960w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
+<img decoding="async" loading="lazy" alt="Single Mattress" width="987" height="815" src="single-mattress-960.webp" srcset="single-mattress-480.webp 480w, single-mattress-960.webp 960w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
+<img decoding="async" loading="lazy" alt="Elite Mattress" width="1031" height="877" src="elite-mattress-960.webp" srcset="elite-mattress-480.webp 480w, elite-mattress-960.webp 960w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
 </div>
 <div class="info-panel">
 <h2 class="title mattress-title">Mattress</h2>
@@ -621,7 +641,7 @@ body {
 </section>
 <section class="product-card furniture-item">
 <div class="image-gallery">
-<img decoding="async" loading="lazy" src="Bedside Table.png"/>
+<img decoding="async" loading="lazy" alt="Bedside Table" width="939" height="710" src="bedside-table-939.webp" srcset="bedside-table-480.webp 480w, bedside-table-939.webp 939w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
 </div>
 <div class="info-panel">
 <h2 class="title">Bedside Table</h2>
@@ -639,8 +659,8 @@ body {
 <span class="dot"></span>
 </div>
 <div class="image-gallery">
-<img decoding="async" loading="lazy" src="2 Door Shoe.png"/>
-<img decoding="async" loading="lazy" src="3 Door Shoe.png"/>
+<img decoding="async" loading="lazy" alt="2 Door Shoe" width="1195" height="896" src="2-door-shoe-960.webp" srcset="2-door-shoe-480.webp 480w, 2-door-shoe-960.webp 960w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
+<img decoding="async" loading="lazy" alt="3 Door Shoe" width="1027" height="1024" src="3-door-shoe-960.webp" srcset="3-door-shoe-480.webp 480w, 3-door-shoe-960.webp 960w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
 </div>
 <div class="info-panel">
 <h2 class="title">Small Almirah or Shoe Rack</h2>
@@ -655,7 +675,7 @@ body {
 </section>
 <section class="product-card furniture-item">
 <div class="image-gallery gallery-60">
-<img decoding="async" loading="lazy" src="Single Wooden Bed.png?w=800"/>
+<img decoding="async" loading="lazy" alt="Single Wooden Bed" width="891" height="939" src="single-wooden-bed-891.webp" srcset="single-wooden-bed-480.webp 480w, single-wooden-bed-891.webp 891w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
 </div>
 <div class="info-panel">
 <h2 class="title">Wooden Single Bed With Storage</h2>
@@ -673,8 +693,8 @@ body {
 <span class="dot"></span>
 </div>
 <div class="image-gallery gallery-60">
-<img decoding="async" loading="lazy" src="Almirah 1.png?w=800"/>
-<img decoding="async" loading="lazy" src="Almirah 2.png?w=800"/>
+<img decoding="async" loading="lazy" alt="Almirah 1" width="767" height="1002" src="almirah-1-767.webp" srcset="almirah-1-480.webp 480w, almirah-1-767.webp 767w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
+<img decoding="async" loading="lazy" alt="Almirah 2" width="896" height="1171" src="almirah-2-896.webp" srcset="almirah-2-480.webp 480w, almirah-2-896.webp 896w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
 </div>
 <div class="info-panel">
 <h2 class="title">2 Door Almirah with Mirror</h2>
@@ -694,9 +714,9 @@ body {
 <span class="dot"></span>
 </div>
 <div class="image-gallery gallery-60">
-<img decoding="async" loading="lazy" src="Dressing1.png?w=800"/>
-<img decoding="async" loading="lazy" src="Dressing2.png?w=800"/>
-<img decoding="async" loading="lazy" src="Dressing Table with Slab.png?w=800"/>
+<img decoding="async" loading="lazy" alt="Dressing1" width="697" height="1188" src="dressing1-697.webp" srcset="dressing1-380.webp 380w, dressing1-697.webp 697w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
+<img decoding="async" loading="lazy" alt="Dressing2" width="783" height="1183" src="dressing2-783.webp" srcset="dressing2-429.webp 429w, dressing2-783.webp 783w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
+<img decoding="async" loading="lazy" alt="Dressing Table with Slab" width="751" height="1157" src="dressing-table-with-slab-751.webp" srcset="dressing-table-with-slab-421.webp 421w, dressing-table-with-slab-751.webp 751w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
 </div>
 <div class="info-panel">
 <h2 class="title">Dressing Table</h2>
@@ -716,9 +736,9 @@ body {
 <span class="dot"></span>
 </div>
 <div class="image-gallery gallery-60">
-<img decoding="async" loading="lazy" src="Crockery.png?w=800"/>
-<img decoding="async" loading="lazy" src="Crockery Drawer.png?w=800"/>
-<img decoding="async" loading="lazy" src="Crockery Drawer Open.png?w=800"/>
+<img decoding="async" loading="lazy" alt="Crockery" width="815" height="1147" src="crockery-815.webp" srcset="crockery-460.webp 460w, crockery-815.webp 815w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
+<img decoding="async" loading="lazy" alt="Crockery Drawer" width="788" height="1142" src="crockery-drawer-788.webp" srcset="crockery-drawer-447.webp 447w, crockery-drawer-788.webp 788w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
+<img decoding="async" loading="lazy" alt="Crockery Drawer Open" width="813" height="1142" src="crockery-drawer-open-813.webp" srcset="crockery-drawer-open-461.webp 461w, crockery-drawer-open-813.webp 813w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
 </div>
 <div class="info-panel">
 <h2 class="title">Crockery Cabinet or Multi Purpose Almirah</h2>
@@ -740,11 +760,11 @@ body {
 <span class="dot"></span>
 </div>
 <div class="image-gallery office-chair-gallery gallery-55">
-<img decoding="async" loading="lazy" src="Low Mesh Chair.jpeg"/>
-<img decoding="async" loading="lazy" src="Medium Mesh Chair.jpeg"/>
-<img decoding="async" loading="lazy" src="Medium Mesh Chair Back.jpeg"/>
-<img decoding="async" loading="lazy" src="Headrest Chair.jpeg"/>
-<img decoding="async" loading="lazy" src="Headrest Chair Back.jpeg"/>
+<img decoding="async" loading="lazy" alt="Low Mesh Chair" width="1206" height="1237" src="low-mesh-chair-960.webp" srcset="low-mesh-chair-480.webp 480w, low-mesh-chair-960.webp 960w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
+<img decoding="async" loading="lazy" alt="Medium Mesh Chair" width="921" height="1215" src="medium-mesh-chair-921.webp" srcset="medium-mesh-chair-480.webp 480w, medium-mesh-chair-921.webp 921w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
+<img decoding="async" loading="lazy" alt="Medium Mesh Chair Back" width="1030" height="1249" src="medium-mesh-chair-back-960.webp" srcset="medium-mesh-chair-back-480.webp 480w, medium-mesh-chair-back-960.webp 960w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
+<img decoding="async" loading="lazy" alt="Headrest Chair" width="1206" height="1327" src="headrest-chair-960.webp" srcset="headrest-chair-480.webp 480w, headrest-chair-960.webp 960w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
+<img decoding="async" loading="lazy" alt="Headrest Chair Back" width="1206" height="1361" src="headrest-chair-back-960.webp" srcset="headrest-chair-back-480.webp 480w, headrest-chair-back-960.webp 960w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
 </div>
 <div class="info-panel">
 <h2 class="title">Black Office Chair</h2>
@@ -760,7 +780,7 @@ body {
 </section>
 <section class="product-card furniture-item">
 <div class="image-gallery gallery-60">
-<img decoding="async" loading="lazy" src="Basic Table.png?w=800"/>
+<img decoding="async" loading="lazy" alt="Basic Table" width="679" height="567" src="basic-table-679.webp" srcset="basic-table-480.webp 480w, basic-table-679.webp 679w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
 </div>
 <div class="info-panel">
 <h2 class="title">Table</h2><table class="price-table"><thead><tr><th>Size</th><th>Height</th><th>Rent</th></tr></thead><tbody><tr><td>2 × 3 (ft)</td><td>2.5 ft</td><td>Rs.149/-</td></tr><tr><td>2.5 × 4 (ft)</td><td>2.5 ft</td><td>Rs.199/-</td></tr></tbody></table>
@@ -772,8 +792,8 @@ body {
 <span class="dot"></span>
 </div>
 <div class="image-gallery gallery-60">
-<img decoding="async" loading="lazy" src="Computer One.png?w=800"/>
-<img decoding="async" loading="lazy" src="ComputerTable2.png?w=800"/>
+<img decoding="async" loading="lazy" alt="Computer One" width="914" height="554" src="computer-one-914.webp" srcset="computer-one-480.webp 480w, computer-one-914.webp 914w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
+<img decoding="async" loading="lazy" alt="ComputerTable2" width="1061" height="655" src="computertable2-960.webp" srcset="computertable2-480.webp 480w, computertable2-960.webp 960w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
 </div>
 <div class="info-panel">
 <h2 class="title">Computer Table</h2>
@@ -792,8 +812,8 @@ body {
 <span class="dot"></span>
 </div>
 <div class="image-gallery gallery-60">
-<img decoding="async" loading="lazy" src="Coffee Table 1.png?w=800"/>
-<img decoding="async" loading="lazy" src="Coffee Table2.png?w=800"/>
+<img decoding="async" loading="lazy" alt="Coffee Table 1" width="1147" height="752" src="coffee-table-1-960.webp" srcset="coffee-table-1-480.webp 480w, coffee-table-1-960.webp 960w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
+<img decoding="async" loading="lazy" alt="Coffee Table2" width="936" height="664" src="coffee-table2-936.webp" srcset="coffee-table2-480.webp 480w, coffee-table2-936.webp 936w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
 </div>
 <div class="info-panel">
 <h2 class="title">Coffee Table</h2>
@@ -812,8 +832,8 @@ body {
 <span class="dot"></span>
 </div>
 <div class="image-gallery gallery-60">
-<img decoding="async" loading="lazy" src="Foldable Table.png?w=800"/>
-<img decoding="async" loading="lazy" src="Foldable Table DD.png?w=800"/>
+<img decoding="async" loading="lazy" alt="Foldable Table" width="1152" height="928" src="foldable-table-960.webp" srcset="foldable-table-480.webp 480w, foldable-table-960.webp 960w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
+<img decoding="async" loading="lazy" alt="Foldable Table DD" width="1152" height="928" src="foldable-table-dd-960.webp" srcset="foldable-table-dd-480.webp 480w, foldable-table-dd-960.webp 960w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
 </div>
 <div class="info-panel">
 <h2 class="title">Foldable Table</h2>
@@ -842,7 +862,7 @@ body {
 </section>
 <section class="product-card furniture-item">
 <div class="image-gallery gallery-60">
-<img decoding="async" loading="lazy" src="Queen Double Bed.png?w=800"/>
+<img decoding="async" loading="lazy" alt="Queen Double Bed" width="1084" height="890" src="queen-double-bed-960.webp" srcset="queen-double-bed-480.webp 480w, queen-double-bed-960.webp 960w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
 </div>
 <div class="info-panel">
 <h2 class="title">Wooden Double Bed With Storage</h2>
@@ -872,8 +892,8 @@ body {
 <span class="dot"></span>
 </div>
 <div class="image-gallery gallery-60">
-<img decoding="async" loading="lazy" src="Sofa Set.png?w=800"/>
-<img decoding="async" loading="lazy" src="Sofa Color.png?w=800"/>
+<img decoding="async" loading="lazy" alt="Sofa Set" width="687" height="414" src="sofa-set-687.webp" srcset="sofa-set-480.webp 480w, sofa-set-687.webp 687w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
+<img decoding="async" loading="lazy" alt="Sofa Color" width="1294" height="693" src="sofa-color-960.webp" srcset="sofa-color-480.webp 480w, sofa-color-960.webp 960w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
 </div>
 <div class="info-panel">
 <h2 class="title">Sofa Set and Table</h2>
@@ -891,7 +911,7 @@ body {
 </section>
 <section class="product-card furniture-item">
 <div class="image-gallery gallery-60">
-<img decoding="async" loading="lazy" src="TV Unit.png?w=800"/>
+<img decoding="async" loading="lazy" alt="TV Unit" width="808" height="603" src="tv-unit-808.webp" srcset="tv-unit-480.webp 480w, tv-unit-808.webp 808w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
 </div>
 <div class="info-panel">
 <h2 class="title">TV Unit</h2>
@@ -907,7 +927,7 @@ body {
 <!-- ==================== ELECTRONICS ITEMS ==================== -->
 <section class="product-card electronics-item hidden">
 <div class="image-gallery gallery-60">
-<img decoding="async" loading="lazy" src="Monitor.jpg?w=800"/>
+<img decoding="async" loading="lazy" alt="Monitor" width="1023" height="922" src="monitor-960.webp" srcset="monitor-480.webp 480w, monitor-960.webp 960w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
 </div>
 <div class="info-panel">
 <h2 class="title">Monitor Full HD</h2><table class="price-table"><thead><tr><th>Size</th><th>Resolution</th><th>Rent</th></tr></thead><tbody><tr><td>24 Inch</td><td>Full HD</td><td>Rs.599/-</td></tr></tbody></table>
@@ -921,10 +941,10 @@ body {
 <span class="dot"></span>
 </div>
 <div class="image-gallery gallery-60">
-<img decoding="async" loading="lazy" src="Fridge 1.png?w=800"/>
-<img decoding="async" loading="lazy" src="Fridge 2.png?w=800"/>
-<img decoding="async" loading="lazy" src="DD Fridge1.png?w=800"/>
-<img decoding="async" loading="lazy" src="DD Fridge2.png?w=800"/>
+<img decoding="async" loading="lazy" alt="Fridge 1" width="691" height="1255" src="fridge-1-691.webp" srcset="fridge-1-357.webp 357w, fridge-1-691.webp 691w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
+<img decoding="async" loading="lazy" alt="Fridge 2" width="833" height="1147" src="fridge-2-833.webp" srcset="fridge-2-471.webp 471w, fridge-2-833.webp 833w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
+<img decoding="async" loading="lazy" alt="DD Fridge1" width="914" height="1721" src="dd-fridge1-688.webp" srcset="dd-fridge1-344.webp 344w, dd-fridge1-688.webp 688w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
+<img decoding="async" loading="lazy" alt="DD Fridge2" width="914" height="1721" src="dd-fridge2-688.webp" srcset="dd-fridge2-344.webp 344w, dd-fridge2-688.webp 688w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
 </div>
 <div class="info-panel">
 <h2 class="title">Refrigerator or Fridge</h2><br/>
@@ -956,7 +976,7 @@ body {
 </section>
 <section class="product-card electronics-item hidden">
 <div class="image-gallery gallery-60">
-<img decoding="async" loading="lazy" src="Washing Machine.png?w=800"/>
+<img decoding="async" loading="lazy" alt="Washing Machine" width="658" height="1024" src="washing-machine-658.webp" srcset="washing-machine-416.webp 416w, washing-machine-658.webp 658w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
 </div>
 <div class="info-panel">
 <h2 class="title">Fully Automatic Washing Machine Top Loaded</h2><table class="price-table"><thead><tr><th>Capacity</th><th>Type</th><th>Rent</th></tr></thead><tbody><tr><td>6–7 Kg</td><td>Fully Automatic Top Load</td><td>Rs.649/-</td></tr></tbody></table>
@@ -967,7 +987,7 @@ body {
 </section>
 <section class="product-card electronics-item hidden">
 <div class="image-gallery gallery-60">
-<img decoding="async" loading="lazy" src="Television.jpg"/>
+<img decoding="async" loading="lazy" alt="Television" width="606" height="588" src="television-606.webp" srcset="television-480.webp 480w, television-606.webp 606w" sizes="(min-width:1200px) 410px,(min-width:768px) 46vw,96vw"/>
 </div>
 <div class="info-panel">
 <h2 class="title">Television</h2><br/>
@@ -1102,7 +1122,7 @@ categoryTabs.forEach(tab => {
 
             top:
                 document.querySelector('.category-tabs').offsetTop
-                - 125,
+                - 80,
 
             behavior: 'smooth'
 
